@@ -1,0 +1,20 @@
+.my-node-animation-01 {
+  background: linear-gradient(to bottom, #00ffff, #ff00ff, #00ffff);
+  background-size: 100% 200%;
+  animation: gradient-flow 6s ease-in-out infinite;
+}
+
+@keyframes gradient-flow {
+  0% {
+    background-position: 50% 0%;
+  }
+
+  50% {
+    background-position: 50% 100%;
+  }
+
+  100% {
+    background-position: 50% 0%;
+  }
+}
+

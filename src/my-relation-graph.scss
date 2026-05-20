@@ -1,0 +1,78 @@
+.my-graph {
+  .relation-graph {
+    .rg-node-peel {
+      .rg-node {
+        color: #999999;
+      }
+    }
+
+    .rg-node-peel.rg-node-checked {
+      .rg-node {
+        color: #f43ce5;
+
+        .my-node-text {
+          color: #f43ce5;
+        }
+      }
+    }
+
+    .rg-line-peel.rg-line-checked {
+      .rg-line {
+        stroke: #f43ce5;
+      }
+
+      .rg-line-label {
+        color: #ffffff;
+        background-color: #f43ce5;
+      }
+    }
+  }
+}
+
+.custom-root-node {
+  position: relative;
+  z-index: 555;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 9999px;
+  font-size: 18px;
+}
+
+.custom-root-label {
+  width: 100%;
+  padding: 8px 0;
+  border-top: 1px solid #6b7280;
+  border-bottom: 1px solid #6b7280;
+  color: #ffffff;
+  text-align: center;
+  background: rgba(243, 244, 246, 0.4);
+}
+
+.custom-normal-node {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.my-node-text {
+  position: absolute;
+  margin-top: 100%;
+  padding: 2px 8px;
+  border-radius: 8px;
+  color: #111827;
+  font-size: 12px;
+  line-height: 18px;
+  white-space: nowrap;
+  background: #e5e7eb;
+  transform: translateY(15px);
+}
+
